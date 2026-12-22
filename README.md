@@ -1,4 +1,4 @@
-HI, I'm Kishoree Jagtap 👋
+<h2><b>HI, I'm Kishoree Jagtap 👋</b></h2>
 # 🙋‍♀️ About Me
 
 I'm a Computer Engineering student passionate about software development, problem-solving, and building practical tech solutions.
